@@ -1,0 +1,47 @@
+feature,area,priority,original,clone,notes
+Sign up and sign in with email,auth,must,yes,yes,
+Sign in with Google,auth,must,yes,yes,"tested against a stand-in, needs your keys"
+Create a workspace,workspace,must,yes,yes,
+Invite people by link,workspace,must,yes,yes,
+Roles (owner admin member),workspace,must,yes,yes,
+Create edit archive projects,projects,must,yes,yes,
+Private projects with members,projects,must,yes,yes,
+Sections,projects,must,yes,yes,
+Create edit complete delete tasks,tasks,must,yes,yes,
+Assignee and start and due dates,tasks,must,yes,yes,
+Subtasks,tasks,must,yes,yes,
+Comments and activity,tasks,must,yes,yes,
+Followers,tasks,should,yes,yes,
+Dependencies,tasks,should,yes,yes,
+Custom fields,tasks,should,yes,yes,
+Milestones and approvals,tasks,should,yes,yes,
+Repeating tasks,tasks,could,yes,yes,
+One task in several projects,tasks,could,yes,no,one project per task
+List view,views,must,yes,yes,
+Board view with drag and drop,views,must,yes,yes,
+Calendar view,views,must,yes,yes,
+Timeline view,views,should,yes,yes,
+Filter and sort,views,should,yes,yes,
+My tasks,personal,must,yes,yes,
+Inbox notifications,personal,must,yes,yes,
+Search,personal,must,yes,yes,
+Status updates,reporting,should,yes,yes,
+Project dashboard,reporting,should,yes,yes,
+All projects overview (portfolio),reporting,should,yes,yes,
+Goals,reporting,should,yes,yes,
+Workload view,reporting,could,yes,partial,dashboard counts open tasks by person
+Rules,automation,should,yes,yes,
+Intake forms,automation,could,yes,no,
+Project templates,automation,could,yes,partial,copy any project
+CSV export,data,should,yes,yes,
+API tokens and task API,data,should,yes,yes,
+Google Calendar sync,google,must,yes,yes,"one way, tested against a stand-in"
+Attach Google Drive files,google,must,yes,partial,"code done, picker not tested live"
+Gmail add-on,google,should,yes,partial,"code done, not installed or tested live"
+Google Chat alerts,google,should,yes,yes,tested against a stand-in
+Export to Google Sheets,google,should,yes,yes,tested against a stand-in
+Smart chips in Docs,google,could,yes,no,
+File uploads,tasks,should,yes,no,Drive files and links instead
+Email notifications,personal,should,yes,partial,"needs a Resend key, not tested live"
+Native mobile apps,mobile,could,yes,no,the web app works on phones
+Integration marketplace,integrations,could,yes,skip,their partner network

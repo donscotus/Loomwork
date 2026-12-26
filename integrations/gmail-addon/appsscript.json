@@ -1,0 +1,19 @@
+{
+  "timeZone": "Etc/UTC",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/gmail.addons.execute",
+    "https://www.googleapis.com/auth/gmail.addons.current.message.metadata",
+    "https://www.googleapis.com/auth/script.external_request"
+  ],
+  "urlFetchWhitelist": ["https://YOUR-APP-ADDRESS/"],
+  "addOns": {
+    "common": {
+      "name": "Loomwork",
+      "logoUrl": "https://www.gstatic.com/images/icons/material/system/1x/label_googblue_48dp.png",
+      "homepageTrigger": { "runFunction": "onHomepage" }
+    },
+    "gmail": { "contextualTriggers": [{ "unconditional": {}, "onTriggerFunction": "onMessage" }] }
+  }
+}
